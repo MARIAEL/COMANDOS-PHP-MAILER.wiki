@@ -4,13 +4,13 @@ PHPMailer es una clase php para enviar emails basada en el componente active ser
 
 #Sus propiedades y métodos principales.  
 
-![](http://grabilla.com/0530c-c30213cd-bda6-4b4d-90ce-1a116b11b239.png)
+![](http://grabilla.com/0530c-c058647a-1a6f-46bc-86c6-ae241a65a9b3.png)
 
-![](http://grabilla.com/0530c-466274dd-42c2-4bb8-aaf3-60a951ae51d8.png)
+![](http://grabilla.com/0530c-b820abe7-c742-401c-b8c1-05dd83546dcb.png)
 
-![](http://grabilla.com/0530c-637ee66e-8b13-4df7-ab63-539c1ece4cf9.png)
+![](http://grabilla.com/0530c-9da85b11-4a8b-4b99-a9a1-34c9c37a2968.png)
 
-![](http://grabilla.com/0530c-d0b2130f-277c-4e23-a14f-d38a5151f84d.html)
+![](http://grabilla.com/0530c-578a0e93-e511-4721-8ba7-12f21fcc3633.png)
 
 #CharSet  
 
