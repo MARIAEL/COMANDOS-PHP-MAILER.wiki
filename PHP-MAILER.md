@@ -12,6 +12,8 @@ PHPMailer es una clase php para enviar emails basada en el componente active ser
 
 ![](http://grabilla.com/0530c-578a0e93-e511-4721-8ba7-12f21fcc3633.png)
 
+http://www.islavisual.com/articulos/desarrollo_web/clase-phpmailer-para-el-envio-de-correos-a-traves-de-smtp.php
+
 #CharSet  
 
 Para visualizar una página HTML correctamente, un navegador web debe conocer el conjunto de caracteres usado en la página.  
@@ -37,6 +39,10 @@ Indica que hay que enviar vía SMTP.
 Autenticación SMTP , a menudo abreviado SMTP AUTH , es una extensión del protocolo de transferencia de correo simple por el cual un cliente SMTP puede iniciar sesión mediante un mecanismo de autenticación elegido entre los admitidos por el servidor SMTP.   
 
 #SMTPSecure  
+
+Se refiere a un método para asegurar SMTP con la seguridad de capa de transporte . Su objetivo es proporcionar la autenticación de los compañeros de comunicación, así como la integridad de los datos y la confidencialidad.  
+
+Esto significa que el cliente y el servidor SMTP parecen ser normales en la capa de aplicación , pero la conexión está asegurada por SSL o TLS . Esto sucede cuando se establece la conexión antes de que se ha intercambiado los datos de correo. Desde si desea o no utilizar SSL o TLS no se negocia por los compañeros, SMTPS servicios suelen ser accesibles a un puerto dedicado de los suyos.  
 
 
 
